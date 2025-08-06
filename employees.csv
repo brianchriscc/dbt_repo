@@ -1,0 +1,5 @@
+emp_id,name,department,salary,join_date,gender
+1,Alice,IT,60000,2021-01-15,F
+2,Bob,HR,50000,2020-06-12,M
+3,Charlie,IT,65000,2019-03-20,M
+
